@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Creativo Studio</string>
+    <string name="studio_tagline">Offline Creative Suite</string>
+    <string name="nav_projects">Studio</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_brand">Brand</string>
+    <string name="nav_assets">Assets</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_save">Save</string>
+    <string name="action_export">Export</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+</resources>

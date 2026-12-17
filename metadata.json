@@ -1,0 +1,6 @@
+{
+  "name": "Creativo Studio",
+  "description": "Offline-first creative design suite for graphic design, photo editing, logo making, branding, presentations, and video editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
